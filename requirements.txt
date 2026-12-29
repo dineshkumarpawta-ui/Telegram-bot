@@ -1,1 +1,1 @@
-pyTeleBotApI
+pytelegrambotapi
